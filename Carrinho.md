@@ -26,7 +26,7 @@
 
 ***
 
-##  Na public async index() -> Busca todos os itens guardados na Session;Para cada item, carrega os dados do produto no banco;Calcula o total do  carrinho;Envia tudo para a view.
+##  Na public async index() -> Busca todos os itens guardados na Session -> Para cada item, carrega os dados do produto no banco -> Calcula o total do  carrinho -> Envia tudo para o usuario ver.
 
 ***
 <img width="1503" height="861" alt="image" src="https://github.com/user-attachments/assets/e19d0fca-3636-4688-a4ca-08344afe7a5c" />
