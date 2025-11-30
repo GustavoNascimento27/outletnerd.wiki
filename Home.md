@@ -1,4 +1,7 @@
-<p align="center"><img width="221" height="221" alt="Group 23(1)" src="https://github.com/user-attachments/assets/3c6d7e20-fc98-4564-99ab-7e2f8519fd99" /> </p>
+<p align="center"><img width="220" height="220" alt="Logo de outletnerd Produtose Geek" src="https://github.com/user-attachments/assets/7c062048-433f-4009-8409-62fdabadd2a2" />
+ </p>
+
+
 
 
 
