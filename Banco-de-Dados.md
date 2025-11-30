@@ -1,0 +1,2 @@
+## Nosso sistema usa de funções escritas direto dos repositórios do asp.net para realizar ações como criar e deletar produtos.
+### Optamos por isso pela praticidade e unificação de plataformas para desenvolvimento completo do sistema
