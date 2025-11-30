@@ -10,3 +10,12 @@
 
 
 <h2 align="center"> Esta wiki documenta o funcionamento e estrutura de telas, funcionalidades e comportamento esperado do sistema. </h2>
+
+
+***
+<h2>Desenvolvido pela [4TECHNE](https://github.com/kakacodee/4Techne)</h2>
+<p align="center">
+<img width="1032" height="337" alt="4TECHNE" src="https://github.com/user-attachments/assets/3fd0f556-6542-437c-aed1-231f16961a52" />
+</p>
+
+
